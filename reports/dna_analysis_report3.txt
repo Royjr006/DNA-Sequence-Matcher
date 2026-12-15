@@ -1,0 +1,42 @@
+DNA SEQUENCE ANALYSIS REPORT
+=============================================
+
+DNA INFORMATION
+---------------------------------------------
+DNA Sequence: ATGCGATCGATCGGCTA
+Sequence Length: 17
+
+KMP PATTERN SEARCH
+---------------------------------------------
+Search Pattern: ATG
+Total Occurrences: 1
+Matching Positions: [0]
+
+DNA BASE COUNTING
+---------------------------------------------
+Adenine (A): 4
+Thymine (T): 4
+Guanine (G): 5
+Cytosine (C): 4
+
+DNA CONTENT ANALYSIS
+---------------------------------------------
+GC Content: 52.94%
+AT Content: 47.06%
+
+COMPLEMENTARY DNA
+---------------------------------------------
+TACGCTAGCTAGCCGAT
+
+REVERSE COMPLEMENT
+---------------------------------------------
+TAGCCGATCGATCGCAT
+
+DNA REGION EXTRACTION
+---------------------------------------------
+Start Position: 0
+End Position: 10
+Extracted Region: ATGCGATCGA
+
+=============================================
+END OF REPORT

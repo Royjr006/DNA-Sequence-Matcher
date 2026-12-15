@@ -1,0 +1,42 @@
+DNA SEQUENCE ANALYSIS REPORT
+=============================================
+
+DNA INFORMATION
+---------------------------------------------
+DNA Sequence: AAAAAA
+Sequence Length: 6
+
+KMP PATTERN SEARCH
+---------------------------------------------
+Search Pattern: AAA
+Total Occurrences: 4
+Matching Positions: [0, 1, 2, 3]
+
+DNA BASE COUNTING
+---------------------------------------------
+Adenine (A): 6
+Thymine (T): 0
+Guanine (G): 0
+Cytosine (C): 0
+
+DNA CONTENT ANALYSIS
+---------------------------------------------
+GC Content: 0.00%
+AT Content: 100.00%
+
+COMPLEMENTARY DNA
+---------------------------------------------
+TTTTTT
+
+REVERSE COMPLEMENT
+---------------------------------------------
+TTTTTT
+
+DNA REGION EXTRACTION
+---------------------------------------------
+Start Position: 0
+End Position: 6
+Extracted Region: AAAAAA
+
+=============================================
+END OF REPORT

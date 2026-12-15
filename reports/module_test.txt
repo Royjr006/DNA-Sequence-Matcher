@@ -1,0 +1,4 @@
+DNA ANALYSIS REPORT
+Sequence: ATGCGA
+Length: 6
+GC Content: 50.00%

@@ -1,0 +1,66 @@
+
+DNA ANALYSIS REPORT
+========================================
+
+ORIGINAL DNA SEQUENCE
+----------------------------------------
+
+DNA Sequence: ATGCGA
+Sequence Length: 6
+
+
+DNA BASE COUNTING
+----------------------------------------
+
+Adenine (A): 2
+Thymine (T): 1
+Guanine (G): 2
+Cytosine (C): 1
+
+
+DNA BASE PERCENTAGES
+----------------------------------------
+
+A Percentage: 33.33%
+T Percentage: 16.67%
+G Percentage: 33.33%
+C Percentage: 16.67%
+
+
+GC AND AT CONTENT
+----------------------------------------
+
+GC Content: 50.00%
+AT Content: 50.00%
+
+
+COMPLEMENTARY DNA
+----------------------------------------
+
+TACGCT
+
+
+REVERSE COMPLEMENT
+----------------------------------------
+
+TCGCAT
+
+
+KMP PATTERN SEARCH
+----------------------------------------
+
+Search Pattern: GC
+Search Result: Pattern found!
+Total Occurrences: 1
+Matching Positions: [2]
+
+
+DNA REGION EXTRACTION
+----------------------------------------
+
+Extracted DNA Region: ATGCG
+Extracted Region: ATGCG
+
+
+DNA Analysis Completed Successfully!
+========================================

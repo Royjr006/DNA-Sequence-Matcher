@@ -1,0 +1,38 @@
+========== DNA ANALYSIS REPORT ==========
+
+DNA Sequence: ATGCGATCGATCGGCTA
+Sequence Length: 17
+
+========== KMP SEARCH RESULTS ==========
+
+Search Pattern: GC
+Total Occurrences: 2
+Matching Positions: [2, 13]
+
+========== BASE COUNTING ==========
+
+Adenine (A): 4
+Thymine (T): 4
+Guanine (G): 5
+Cytosine (C): 4
+
+========== DNA CONTENT ==========
+
+GC Content: 52.94%
+AT Content: 47.06%
+
+========== COMPLEMENTARY DNA ==========
+
+Complement: TACGCTAGCTAGCCGAT
+
+========== REVERSE COMPLEMENT ==========
+
+Reverse Complement: TAGCCGATCGATCGCAT
+
+========== DNA REGION EXTRACTION ==========
+
+Start Position: 0
+End Position: 5
+Extracted DNA Region: ATGCG
+
+========================================
